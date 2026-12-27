@@ -7,8 +7,6 @@ jobs:
       matrix:
         include:
           - { target: Android64, os: ubuntu-latest }
-          - { target: Android32, os: ubuntu-latest }
-          - { target: iOS, os: macos-latest }
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
